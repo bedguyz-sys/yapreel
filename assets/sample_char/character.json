@@ -1,0 +1,35 @@
+{
+  "name": "Pip",
+  "voice": {
+    "engine": "edge",
+    "name": "ko-KR-InJoonNeural",
+    "rate": "+12%",
+    "pitch": "+0Hz"
+  },
+  "cycle": [
+    "idle",
+    "point"
+  ],
+  "thinking": "think",
+  "keywords": {
+    "happy": [
+      "안녕",
+      "축하",
+      "완성",
+      "좋아",
+      "hello",
+      "yay"
+    ],
+    "surprised": [
+      "?!",
+      "진짜",
+      "헉",
+      "wow"
+    ],
+    "think": [
+      "음…",
+      "글쎄",
+      "hmm"
+    ]
+  }
+}

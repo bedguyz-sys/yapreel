@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+examples/build_*/
+examples/*.mp4
+*.mp4
+!docs/*.mp4
+extras/videomaker/bin/
+extras/videomaker/obj/
+*_key.txt
+.env

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yapreel"
+version = "0.1.0"
+description = "Write a script, get a video (or a vertical short) where a character says it: subtitles, free neural voice, moving mouth."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = [
+    "Pillow>=9.2",
+    "numpy>=1.21",
+    "opencv-python-headless>=4.5",
+    "imageio-ffmpeg>=0.4.9",
+    "edge-tts>=6.1",
+]
+keywords = ["video", "tts", "shorts", "subtitles", "animation", "korean"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Video",
+]
+
+[tool.setuptools]
+packages = ["yapreel"]
